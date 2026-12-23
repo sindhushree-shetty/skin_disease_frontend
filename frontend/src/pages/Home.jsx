@@ -51,51 +51,78 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-[#f7faf9] text-slate-800">
-      <header className="sticky top-0 z-10 border-b border-slate-100 bg-white/95">
-        <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
-          <a href="#" className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-teal-700 text-2xl text-white">
-              ✳
-            </div>
-            <div>
-              <p className="text-lg font-bold tracking-tight">
-                Derma<span className="text-teal-700">Vision</span>
-              </p>
-              <p className="text-xs text-slate-500">
-                AI Skin Health Assistant
-              </p>
-            </div>
-          </a>
 
-          
-<div className="hidden items-center gap-8 text-sm font-medium md:flex">
-  <Link to="/" className="hover:text-teal-700">
-    Home
-  </Link>
+      
+<header className="sticky top-0 z-20 border-b border-teal-100/70 bg-white/95 backdrop-blur-xl">
+  <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
 
-  <a href="/#how-it-works" className="hover:text-teal-700">
-    How it works
-  </a>
+    {/* Brand */}
+    <Link to="/" className="flex shrink-0 items-center gap-3">
+      <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-teal-700 text-2xl text-white shadow-md shadow-teal-900/10">
+        ✳
+      </div>
 
-  <Link to="/analyze" className="hover:text-teal-700">
-    Skin analysis
-  </Link>
+      <div>
+        <p className="text-lg font-bold tracking-tight text-slate-800">
+          Derma<span className="text-teal-700">Vision</span>
+        </p>
+        <p className="text-xs text-slate-500">
+          AI Skin Health Assistant
+        </p>
+      </div>
+    </Link>
 
-  <Link to="/results" className="hover:text-teal-700">
-    Results
-  </Link>
-</div>
+    {/* Navigation */}
+    <div className="hidden items-center gap-8 text-sm font-medium text-slate-600 lg:flex">
+      <Link
+        to="/"
+        className="rounded-lg bg-teal-50 px-3 py-2 text-teal-800"
+      >
+        Home
+      </Link>
 
+      <a
+        href="/#how-it-works"
+        className="transition hover:text-teal-700"
+      >
+        How it works
+      </a>
 
-        
-        <Link 
-            to="/analyze"
-            className="rounded-full bg-teal-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-teal-800"
-        >
-            Get started ↗
-          </Link>
-        </nav>
-      </header>
+      <a
+        href="/#analyze"
+        className="transition hover:text-teal-700"
+      >
+        Skin analysis
+      </a>
+      <Link
+  to="/results"
+  className="transition hover:text-teal-700"
+>
+  Results
+</Link>
+    </div>
+    
+
+    {/* Login and Signup */}
+    <div className="flex items-center gap-3">
+      <Link
+        to="/login"
+        className="rounded-xl px-4 py-3 text-sm font-semibold text-teal-800 transition hover:bg-teal-50"
+      >
+        Login
+      </Link>
+
+      <Link
+        to="/signup"
+        className="rounded-xl bg-teal-700 px-5 py-3 text-sm font-semibold text-white shadow-md shadow-teal-900/10 transition hover:-translate-y-0.5 hover:bg-teal-800"
+      >
+        Get Started <span className="ml-1">↗</span>
+      </Link>
+    </div>
+
+  </nav>
+</header>
+
 
       <main>
         <section id="home" className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 md:grid-cols-2 md:px-8 md:py-24">
